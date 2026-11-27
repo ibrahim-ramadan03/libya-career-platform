@@ -18,7 +18,7 @@
     --surface: #ffffff;
     --surface-soft: #f8fafc;
 
-    --text: #0d243a;
+    --text: #000000;
     --muted: #718096;
 
     --border: #e4ebf1;
@@ -68,7 +68,7 @@ textarea {
     --bg: #07131f;
     --surface: #0d1c2a;
     --surface-soft: #112435;
-    --text: #f1f5f9;
+    --text: #ffffff;
     --muted: #9db0c2;
     --border: #213547;
 
@@ -183,6 +183,7 @@ textarea {
 .logo strong,
 .logo small {
     display: block;
+    color: var(--text);
 }
 
 .logo strong {
@@ -309,6 +310,7 @@ textarea {
 
 .profile-button strong {
     font-size: 9px;
+    color: var(--text);
 }
 
 .profile-button small {
@@ -526,6 +528,7 @@ textarea {
 .visual-main > span,
 .visual-main small {
     display: block;
+    color: var(--primary-light);
 }
 
 .visual-main strong {
@@ -592,6 +595,7 @@ textarea {
 .visual-floating strong,
 .visual-floating span {
     display: block;
+    color: var(--text);
 }
 
 .visual-floating strong {
@@ -658,6 +662,7 @@ textarea {
 .numbers strong {
     align-self: end;
     font-size: 18px;
+    color: var(--text);
 }
 
 .numbers span {
@@ -690,6 +695,7 @@ textarea {
 .section-title-row h2 {
     margin-top: 4px;
     font-size: 26px;
+    color: var(--text);
 }
 
 .section-title-row p {
@@ -820,6 +826,7 @@ textarea {
 .job-card h3 {
     margin: 5px 0;
     font-size: 15px;
+    color: var(--text);
 }
 
 .job-place {
@@ -1356,6 +1363,7 @@ textarea {
     color: #dbe5ec;
     font-size: 20px;
     font-weight: 800;
+    color: var(--text);
 }
 
 .step-card > div {
@@ -1367,10 +1375,20 @@ textarea {
     color: var(--primary);
     background: var(--primary-light);
 }
-
+::-webkit-scrollbar{
+    width: 5px;
+}
+::-webkit-scrollbar-track{
+    background: var(--border);
+}
+::-webkit-scrollbar-thumb{
+    background: var(--text);
+    border-radius: 10px;
+}
 .step-card h3 {
     margin-top: 20px;
     font-size: 13px;
+    color: var(--text);
 }
 
 .step-card p {
@@ -1405,6 +1423,7 @@ textarea {
 .dashboard-welcome h1 {
     margin-top: 5px;
     font-size: 27px;
+    color: var(--text);
 }
 
 .dashboard-welcome p {
@@ -1447,6 +1466,7 @@ textarea {
 .completion-info strong,
 .completion-info span {
     font-size: 9px;
+    color: var(--text);
 }
 
 .completion-info span {
@@ -1551,13 +1571,14 @@ textarea {
 }
 
 .editor-heading > div > span {
-    color: var(--primary);
+    color: var(--text);
     font-size: 8px;
 }
 
 .editor-heading h2 {
     margin-top: 3px;
     font-size: 18px;
+    color: var(--text);
 }
 
 .editor-heading button {
@@ -1653,6 +1674,7 @@ textarea {
 
 .form-section-title h3 {
     font-size: 11px;
+    color: var(--text);
 }
 
 .form-section-title span {
@@ -1770,6 +1792,7 @@ textarea {
 .cv-upload strong,
 .cv-upload span {
     display: block;
+    color: var(--text);
 }
 
 .cv-upload strong {
@@ -1839,6 +1862,7 @@ textarea {
 .application-row strong,
 .application-row span {
     display: block;
+    color: var(--text);
 }
 
 .application-row strong {
@@ -1900,6 +1924,7 @@ textarea {
 .dashboard-stat > strong,
 .dashboard-stat > small {
     display: block;
+    color: var(--text);
 }
 
 .dashboard-stat > span {
@@ -1983,6 +2008,7 @@ textarea {
 .applicant-person strong,
 .applicant-person small {
     display: block;
+    color: var(--text);
 }
 
 .applicant-person strong {
@@ -2402,6 +2428,7 @@ textarea {
 .account-types strong,
 .account-types small {
     display: block;
+    color: var(--text);
 }
 
 .account-types strong {
@@ -2483,6 +2510,7 @@ textarea {
 .education-box strong,
 .education-box span {
     display: block;
+    color: var(--text);
 }
 
 .education-box strong {
@@ -2543,6 +2571,7 @@ textarea {
 .footer-brand strong,
 .footer-brand span {
     display: block;
+    color: var(--text);
 }
 
 .footer-brand strong {
@@ -2565,6 +2594,7 @@ textarea {
     margin-bottom: 10px;
     color: #ffd968;
     font-size: 8px;
+    color: var(--text);
 }
 
 .footer-links button {
